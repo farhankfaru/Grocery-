@@ -1,60 +1,226 @@
+```html
 <!doctype html>
 <html lang="en">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
     <title>TAILWIND</title>
+
     <link rel="stylesheet" href="./style.css" />
+
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <!-- favicon -->
+
+    <!-- Favicon -->
     <link
-      rel="icon"
-      href="https://img.icons8.com/?size=512w&id=85180&format=png"
+        rel="icon"
+        href="https://img.icons8.com/?size=512w&id=85180&format=png"
     />
-  </head>
-  <body div class="bg-[url(/images/Bg.jpeg)]" px-20 py-5 min-h-screen>
-    <!-- navbar -->
+</head>
 
-    <nav class="flex justify-between items-center">
-      <!--logo   -->
-      <img
-        class="w-40 cursor-pointer"
-        src="./images/logo-preview.png"
-        alt="loggo"
-      />
+<body class="bg-[url('./images/Bg.jpeg')] bg-cover bg-center bg-fixed px-5 md:px-20 py-5 min-h-screen">
 
-      <!-- links -->
+    <!-- Navbar -->
+    <nav class="flex justify-between items-center flex-wrap gap-5">
 
-      <ul class="text-white flex gap-10">
-        <li><a href="">HOME</a></li>
-        <li><a href="">ABOUT</a></li>
-        <li><a href="">FEATURES</a></li>
-        <li><a href="">CONTACT</a></li>
-      </ul>
-      <!-- cart logo -->
-      <img class="w-10 cursor-pointer" src="./images/cart.png" alt="noimage" />
+        <!-- Logo -->
+        <img
+            class="w-40 cursor-pointer"
+            src="./images/logo-preview.png"
+            alt="logo"
+        />
+
+        <!-- Links -->
+        <ul class="text-white flex gap-5 md:gap-10 flex-wrap">
+            <li><a href="">HOME</a></li>
+            <li><a href="">ABOUT</a></li>
+            <li><a href="">FEATURES</a></li>
+            <li><a href="">CONTACT</a></li>
+        </ul>
+
+        <!-- Cart Logo -->
+        <img
+            class="w-10 cursor-pointer"
+            src="./images/cart.png"
+            alt="cart"
+        />
+
     </nav>
-    <!-- landing section  -->
-    <div class="text-white grid grid-cols-2 my-20  items-center">
-      <!-- content section  -->
-      <div class="">
-        <h1 class="text-6xl font-bold mb-10">Groceries delivery in 15 minutes</h1>
-        <p class="mb-10">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos unde,
-          molestiae fugit nulla earum in veniam deleniti, velit nostrum rerum
-          alias doloremque sequi maxime ex, quas facilis magni dolor laboriosam!
-        </p>
-         <div>
-             <a class="bg-yellow-600 py-2 px-5 border rounded-4xl hover:bg-transparent mr-10 " href="">Order Now </a>
-             <a href="">Download App &daar;</a>
-         </div>
-         
-      </div>
 
-      <!-- image part -->
-        <img class="ml-40" src="./images/image-grocery.png" alt="Groceries">
+
+    <!-- Landing Section -->
+    <div class="text-white grid grid-cols-1 md:grid-cols-2 my-20 items-center gap-10">
+
+        <!-- Content Section -->
+        <div>
+
+            <h1 class="text-4xl md:text-6xl font-bold mb-10">
+                Groceries delivery in 15 minutes
+            </h1>
+
+            <p class="mb-10">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                Eos unde, molestiae fugit nulla earum in veniam deleniti,
+                velit nostrum rerum alias doloremque sequi maxime ex,
+                quas facilis magni dolor laboriosam!
+            </p>
+
+            <div>
+
+                <a
+                    class="inline-block bg-yellow-600 py-2 px-5 border rounded-4xl hover:bg-transparent mr-5 duration-300"
+                    href=""
+                >
+                    Order Now
+                </a>
+
+                <a href="">
+                    Download App &darr;
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Image Part -->
+        <img
+            class="w-full max-w-lg mx-auto"
+            src="./images/image-grocery.png"
+            alt="Groceries"
+        />
+
     </div>
-    <!-- cards -->
-    <!-- contact us  -->
-  </body>
+
+
+
+    <!-- Popular Groceries Section -->
+    <section class="text-white text-center my-20 mb-32">
+
+        <!-- Heading -->
+        <h1 class="text-4xl md:text-5xl font-semibold mb-10">
+            POPULAR GROCERIES
+        </h1>
+
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-0 md:px-10">
+
+
+            <!-- Card 1 -->
+            <div class="bg-white w-full h-80 rounded-xl duration-500 hover:-translate-y-3 shadow-lg flex flex-col items-center justify-center overflow-hidden">
+
+                <img
+                    class="w-48 h-48 object-contain"
+                    src="https://img.magnific.com/free-vector/shopping-supermarket-cart-with-grocery-pictogram_1284-11697.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt="Grocery 1"
+                />
+
+                <h3 class="mt-3 text-black text-xl font-semibold">
+                    GROCERY 1
+                </h3>
+
+            </div>
+
+
+
+            <!-- Card 2 -->
+            <div class="bg-white w-full h-80 rounded-xl duration-500 hover:-translate-y-3 shadow-lg flex flex-col items-center justify-center overflow-hidden">
+
+                <img
+                    class="w-48 h-48 object-contain"
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVDW-KPUjoainfTHdhF6Sk_xGPNstEHUqwuBlqUYdXYA&s=10"
+                    alt="Grocery 2"
+                />
+
+                <h3 class="mt-3 text-black text-xl font-semibold">
+                    GROCERY 2
+                </h3>
+
+            </div>
+
+
+
+            <!-- Card 3 -->
+            <div class="bg-white w-full h-80 rounded-xl duration-500 hover:-translate-y-3 shadow-lg flex flex-col items-center justify-center overflow-hidden">
+
+                <img
+                    class="w-48 h-48 object-contain"
+                    src="https://images.stockcake.com/public/9/8/7/9877d624-9524-4217-ac96-ed9c40629869_large/grocery-shopping-cart-stockcake.jpg"
+                    alt="Grocery 3"
+                />
+
+                <h3 class="mt-3 text-black text-xl font-semibold">
+                    GROCERY 3
+                </h3>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- Contact Us / Footer -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-white mt-20 mb-10 py-10 border-t border-white">
+
+
+        <!-- Contact Details -->
+        <div class="col-span-1">
+
+            <h3 class="font-semibold text-xl">
+                Contact Us
+            </h3>
+
+            <p class="my-3">
+                info@gmail.com
+            </p>
+
+            <p>
+                +91 12335261245
+            </p>
+
+        </div>
+
+
+
+        <!-- Empty Space -->
+        <div class="hidden md:block col-span-2"></div>
+
+
+
+        <!-- Subscribe Section -->
+        <div class="col-span-1">
+
+            <h1 class="text-xl font-semibold">
+                Subscribe to our mail
+            </h1>
+
+            <input
+                class="border mt-3 px-3 py-2 rounded-lg w-full"
+                type="email"
+                placeholder="Email"
+            />
+
+            <button class="bg-yellow-600 px-3 py-2 mt-3 rounded-xl hover:bg-yellow-700 duration-300">
+                Subscribe
+            </button>
+
+        </div>
+
+
+    </div>
+
+     <!-- footer -->
+       <footer class="text-white text-center text-xl">
+       &copy; ALL RIGHTS RESERVED
+
+         
+       </footer>
+
+
+</body>
 </html>
+```
